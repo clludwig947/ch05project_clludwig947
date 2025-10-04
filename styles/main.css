@@ -1,0 +1,81 @@
+footer {
+  text-align: center;
+  background-color: #f1f1f1;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+.navbar {
+  text-align: center;
+  background-color: #d1d1d1;
+  overflow: hidden;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+
+.navbar a {
+  display: inline-block;
+  color: #366fe1;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: underline;
+  font-size: 17px;
+}
+body {
+    --page-bg: #3cc0d2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--page-bg);
+}
+
+/* Make form inputs match the page background color for a seamless look */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  background-color: var(--page-bg);
+}
+nav {
+    background-color: #1ba925b8;
+    padding: 0.5rem 1rem;
+}
+
+nav li {
+    display: inline-block;
+    border-radius: 4px;
+}
+
+
+nav li:hover {
+    background-color: rgba(35, 55, 186, 0.406);
+}
+
+
+nav a {
+    color: #ffffff; 
+    text-decoration: none;
+    font-weight: 700; 
+    display: block;
+    padding: 0.4rem 0.75rem;
+}
+
+.required {
+	border: 2px solid #FFD700; 
+	border-radius: 4px;
+	padding: 0.25rem;
+}
+
+.invalid {
+	border: 2px solid #e53935 !important; 
+	border-radius: 4px;
+	padding: 0.25rem;
+	box-shadow: 0 0 0 3px rgba(229,57,53,0.12); 
+}
+
+.required:focus,
+.invalid:focus {
+	outline: 3px solid rgba(255, 215, 0, 0.25);
+}
