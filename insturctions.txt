@@ -1,0 +1,57 @@
+Validating HTML Forms with JavaScript
+
+1. Initialize a new public repository named ch05project_username, where username is your
+school username.
+
+2. Create a new HTML document named index.html. Use the same structure and tags from
+previous projects. Include a heading 1 with the page name and a navigation menu.
+
+3. Create the subfolders styles, scripts, and media. Inside styles, create a stylesheet named
+main.css. Link the stylesheet in the head section of your HTML page.
+
+4. Inside scripts, create a JavaScript file named form-validation.js. Link the JavaScript file
+in the head section of your HTML page using a relative path.
+
+5. Inside the main section of your page, add a form with at least three required input fields.
+Include one email input, one text input, and one dropdown menu.
+
+6. Add a heading 2 with the text “Contact Form” above your form. Include a label for each
+input field except the button.
+
+7. Add the class “required” to each input field that must be completed. Do not add the class
+to the button.
+
+8. In main.css, create a style for the class “required” that sets a distinct border color for
+required fields. Red and yellow are good choices.
+
+9. Add a span element with the id “missing-count” below the form. This will display the
+number of required fields that are still incomplete.
+
+10. In form-validation.js, create a function named checkMissing() that checks if any required
+fields are empty. Update the span with a message if needed.
+
+11. Add an event listener to the form’s submit button. When clicked, run checkMissing() and
+prevent form submission if inputs are missing.
+
+12. Create a second function named validateEmail() that checks whether the email input has
+at least 8 characters.
+
+13. When the email is invalid, add a class to highlight the field with a red border. Create a style
+for this class in main.css.
+
+14. When the email is valid, remove the red border and return to the required field styling.
+
+15. Use one combined function to run both checkMissing() and validateEmail() when the
+submit button is clicked.
+
+16. Add a submit button using the input type "button" to the form. Do not use the button tag.
+
+17. Use an alert message if form submission is blocked due to incomplete or invalid fields.
+
+18. Test your form in the browser. Use the developer tools to check for JavaScript errors.
+
+19. Add comments to your JavaScript file in paragraph tags that explain the purpose of each
+function. Include a screenshot of your form showing validation in the media subfolder.
+
+20. Save all changes to your project files and push the changes to the repository. Submit a link
+to your GitHub repository.
